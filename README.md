@@ -28,5 +28,8 @@ Random Forest was best: RMSE 1.36 years and R² 0.79, compared with
 Linear Regression at RMSE 1.51 and R² 0.74.
 
 ## How to run
-Open the notebook in Google Colab, upload the two ONS Excel files, and run
-the cells from top to bottom.
+Open the notebook in Google Colab. The notebook loads two original ONS Excel
+files (life expectancy for local areas, and regional GDHI for Scotland), which
+can be downloaded from the ONS website. The saved outputs of a full run are
+included in the notebook, and the merged dataset used for modelling is
+provided as `scotland_integrated_dataset.csv`.
