@@ -1,0 +1,833 @@
+Region,LAD code,Region name,Year,GDHI_per_head
+Scotland,S12000033,Aberdeen City,1997,10085
+Scotland,S12000034,Aberdeenshire,1997,11717
+Scotland,S12000017,Highland,1997,9452
+Scotland,S12000020,Moray,1997,7750
+Scotland,S12000021,North Ayrshire,1997,8059
+Scotland,S12000035,Argyll and Bute,1997,7884
+Scotland,S12000013,Na h-Eileanan Siar,1997,8489
+Scotland,S12000023,Orkney Islands,1997,7702
+Scotland,S12000027,Shetland Islands,1997,9182
+Scotland,S12000041,Angus,1997,10833
+Scotland,S12000042,Dundee City,1997,7976
+Scotland,S12000005,Clackmannanshire,1997,9317
+Scotland,S12000047,Fife,1997,8896
+Scotland,S12000010,East Lothian,1997,11077
+Scotland,S12000019,Midlothian,1997,8765
+Scotland,S12000036,City of Edinburgh,1997,11753
+Scotland,S12000014,Falkirk,1997,8734
+Scotland,S12000048,Perth and Kinross,1997,10960
+Scotland,S12000030,Stirling,1997,11391
+Scotland,S12000040,West Lothian,1997,8421
+Scotland,S12000039,West Dunbartonshire,1997,6922
+Scotland,S12000045,East Dunbartonshire,1997,11333
+Scotland,S12000049,Glasgow City,1997,8882
+Scotland,S12000011,East Renfrewshire,1997,14359
+Scotland,S12000038,Renfrewshire,1997,9212
+Scotland,S12000018,Inverclyde,1997,8383
+Scotland,S12000050,North Lanarkshire,1997,8726
+Scotland,S12000026,Scottish Borders,1997,9319
+Scotland,S12000006,Dumfries and Galloway,1997,9142
+Scotland,S12000008,East Ayrshire,1997,8815
+Scotland,S12000028,South Ayrshire,1997,9385
+Scotland,S12000029,South Lanarkshire,1997,9667
+Scotland,S12000033,Aberdeen City,1998,10253
+Scotland,S12000034,Aberdeenshire,1998,11872
+Scotland,S12000017,Highland,1998,9587
+Scotland,S12000020,Moray,1998,7909
+Scotland,S12000021,North Ayrshire,1998,8117
+Scotland,S12000035,Argyll and Bute,1998,8079
+Scotland,S12000013,Na h-Eileanan Siar,1998,8732
+Scotland,S12000023,Orkney Islands,1998,8340
+Scotland,S12000027,Shetland Islands,1998,8973
+Scotland,S12000041,Angus,1998,10912
+Scotland,S12000042,Dundee City,1998,8174
+Scotland,S12000005,Clackmannanshire,1998,9634
+Scotland,S12000047,Fife,1998,9214
+Scotland,S12000010,East Lothian,1998,11348
+Scotland,S12000019,Midlothian,1998,8943
+Scotland,S12000036,City of Edinburgh,1998,12138
+Scotland,S12000014,Falkirk,1998,8869
+Scotland,S12000048,Perth and Kinross,1998,11199
+Scotland,S12000030,Stirling,1998,11575
+Scotland,S12000040,West Lothian,1998,8690
+Scotland,S12000039,West Dunbartonshire,1998,7188
+Scotland,S12000045,East Dunbartonshire,1998,11598
+Scotland,S12000049,Glasgow City,1998,9032
+Scotland,S12000011,East Renfrewshire,1998,14445
+Scotland,S12000038,Renfrewshire,1998,9385
+Scotland,S12000018,Inverclyde,1998,8534
+Scotland,S12000050,North Lanarkshire,1998,8872
+Scotland,S12000026,Scottish Borders,1998,9719
+Scotland,S12000006,Dumfries and Galloway,1998,9333
+Scotland,S12000008,East Ayrshire,1998,8918
+Scotland,S12000028,South Ayrshire,1998,9541
+Scotland,S12000029,South Lanarkshire,1998,9932
+Scotland,S12000033,Aberdeen City,1999,10237
+Scotland,S12000034,Aberdeenshire,1999,11717
+Scotland,S12000017,Highland,1999,9809
+Scotland,S12000020,Moray,1999,8214
+Scotland,S12000021,North Ayrshire,1999,8249
+Scotland,S12000035,Argyll and Bute,1999,8373
+Scotland,S12000013,Na h-Eileanan Siar,1999,8716
+Scotland,S12000023,Orkney Islands,1999,8912
+Scotland,S12000027,Shetland Islands,1999,9273
+Scotland,S12000041,Angus,1999,11142
+Scotland,S12000042,Dundee City,1999,8582
+Scotland,S12000005,Clackmannanshire,1999,10044
+Scotland,S12000047,Fife,1999,9539
+Scotland,S12000010,East Lothian,1999,11856
+Scotland,S12000019,Midlothian,1999,9473
+Scotland,S12000036,City of Edinburgh,1999,12724
+Scotland,S12000014,Falkirk,1999,9496
+Scotland,S12000048,Perth and Kinross,1999,11202
+Scotland,S12000030,Stirling,1999,11525
+Scotland,S12000040,West Lothian,1999,9338
+Scotland,S12000039,West Dunbartonshire,1999,8354
+Scotland,S12000045,East Dunbartonshire,1999,12724
+Scotland,S12000049,Glasgow City,1999,9497
+Scotland,S12000011,East Renfrewshire,1999,14672
+Scotland,S12000038,Renfrewshire,1999,9906
+Scotland,S12000018,Inverclyde,1999,8948
+Scotland,S12000050,North Lanarkshire,1999,9215
+Scotland,S12000026,Scottish Borders,1999,9905
+Scotland,S12000006,Dumfries and Galloway,1999,9499
+Scotland,S12000008,East Ayrshire,1999,9017
+Scotland,S12000028,South Ayrshire,1999,9966
+Scotland,S12000029,South Lanarkshire,1999,10308
+Scotland,S12000033,Aberdeen City,2000,10915
+Scotland,S12000034,Aberdeenshire,2000,12426
+Scotland,S12000017,Highland,2000,10224
+Scotland,S12000020,Moray,2000,8478
+Scotland,S12000021,North Ayrshire,2000,8813
+Scotland,S12000035,Argyll and Bute,2000,9125
+Scotland,S12000013,Na h-Eileanan Siar,2000,9040
+Scotland,S12000023,Orkney Islands,2000,8591
+Scotland,S12000027,Shetland Islands,2000,10424
+Scotland,S12000041,Angus,2000,12091
+Scotland,S12000042,Dundee City,2000,9025
+Scotland,S12000005,Clackmannanshire,2000,10565
+Scotland,S12000047,Fife,2000,10029
+Scotland,S12000010,East Lothian,2000,12353
+Scotland,S12000019,Midlothian,2000,9791
+Scotland,S12000036,City of Edinburgh,2000,13435
+Scotland,S12000014,Falkirk,2000,9812
+Scotland,S12000048,Perth and Kinross,2000,11784
+Scotland,S12000030,Stirling,2000,11990
+Scotland,S12000040,West Lothian,2000,10202
+Scotland,S12000039,West Dunbartonshire,2000,8751
+Scotland,S12000045,East Dunbartonshire,2000,13786
+Scotland,S12000049,Glasgow City,2000,10121
+Scotland,S12000011,East Renfrewshire,2000,15584
+Scotland,S12000038,Renfrewshire,2000,10514
+Scotland,S12000018,Inverclyde,2000,9555
+Scotland,S12000050,North Lanarkshire,2000,9785
+Scotland,S12000026,Scottish Borders,2000,10515
+Scotland,S12000006,Dumfries and Galloway,2000,9880
+Scotland,S12000008,East Ayrshire,2000,9769
+Scotland,S12000028,South Ayrshire,2000,10412
+Scotland,S12000029,South Lanarkshire,2000,10841
+Scotland,S12000033,Aberdeen City,2001,11605
+Scotland,S12000034,Aberdeenshire,2001,13030
+Scotland,S12000017,Highland,2001,10828
+Scotland,S12000020,Moray,2001,8912
+Scotland,S12000021,North Ayrshire,2001,9453
+Scotland,S12000035,Argyll and Bute,2001,9639
+Scotland,S12000013,Na h-Eileanan Siar,2001,9648
+Scotland,S12000023,Orkney Islands,2001,9190
+Scotland,S12000027,Shetland Islands,2001,10321
+Scotland,S12000041,Angus,2001,12742
+Scotland,S12000042,Dundee City,2001,9663
+Scotland,S12000005,Clackmannanshire,2001,11080
+Scotland,S12000047,Fife,2001,10434
+Scotland,S12000010,East Lothian,2001,12545
+Scotland,S12000019,Midlothian,2001,10155
+Scotland,S12000036,City of Edinburgh,2001,14137
+Scotland,S12000014,Falkirk,2001,10454
+Scotland,S12000048,Perth and Kinross,2001,12526
+Scotland,S12000030,Stirling,2001,12720
+Scotland,S12000040,West Lothian,2001,10805
+Scotland,S12000039,West Dunbartonshire,2001,9219
+Scotland,S12000045,East Dunbartonshire,2001,14168
+Scotland,S12000049,Glasgow City,2001,10568
+Scotland,S12000011,East Renfrewshire,2001,16079
+Scotland,S12000038,Renfrewshire,2001,11302
+Scotland,S12000018,Inverclyde,2001,10245
+Scotland,S12000050,North Lanarkshire,2001,10257
+Scotland,S12000026,Scottish Borders,2001,10926
+Scotland,S12000006,Dumfries and Galloway,2001,10214
+Scotland,S12000008,East Ayrshire,2001,10397
+Scotland,S12000028,South Ayrshire,2001,11084
+Scotland,S12000029,South Lanarkshire,2001,11104
+Scotland,S12000033,Aberdeen City,2002,12105
+Scotland,S12000034,Aberdeenshire,2002,13378
+Scotland,S12000017,Highland,2002,11253
+Scotland,S12000020,Moray,2002,9168
+Scotland,S12000021,North Ayrshire,2002,9988
+Scotland,S12000035,Argyll and Bute,2002,10150
+Scotland,S12000013,Na h-Eileanan Siar,2002,10203
+Scotland,S12000023,Orkney Islands,2002,9444
+Scotland,S12000027,Shetland Islands,2002,10384
+Scotland,S12000041,Angus,2002,13209
+Scotland,S12000042,Dundee City,2002,10120
+Scotland,S12000005,Clackmannanshire,2002,11654
+Scotland,S12000047,Fife,2002,10919
+Scotland,S12000010,East Lothian,2002,12723
+Scotland,S12000019,Midlothian,2002,10567
+Scotland,S12000036,City of Edinburgh,2002,14626
+Scotland,S12000014,Falkirk,2002,10814
+Scotland,S12000048,Perth and Kinross,2002,12475
+Scotland,S12000030,Stirling,2002,12551
+Scotland,S12000040,West Lothian,2002,11333
+Scotland,S12000039,West Dunbartonshire,2002,9485
+Scotland,S12000045,East Dunbartonshire,2002,14833
+Scotland,S12000049,Glasgow City,2002,10963
+Scotland,S12000011,East Renfrewshire,2002,16206
+Scotland,S12000038,Renfrewshire,2002,11388
+Scotland,S12000018,Inverclyde,2002,10328
+Scotland,S12000050,North Lanarkshire,2002,10614
+Scotland,S12000026,Scottish Borders,2002,11378
+Scotland,S12000006,Dumfries and Galloway,2002,10622
+Scotland,S12000008,East Ayrshire,2002,10905
+Scotland,S12000028,South Ayrshire,2002,11493
+Scotland,S12000029,South Lanarkshire,2002,11819
+Scotland,S12000033,Aberdeen City,2003,12537
+Scotland,S12000034,Aberdeenshire,2003,13522
+Scotland,S12000017,Highland,2003,11514
+Scotland,S12000020,Moray,2003,9317
+Scotland,S12000021,North Ayrshire,2003,10314
+Scotland,S12000035,Argyll and Bute,2003,10461
+Scotland,S12000013,Na h-Eileanan Siar,2003,10478
+Scotland,S12000023,Orkney Islands,2003,9612
+Scotland,S12000027,Shetland Islands,2003,10867
+Scotland,S12000041,Angus,2003,13225
+Scotland,S12000042,Dundee City,2003,10330
+Scotland,S12000005,Clackmannanshire,2003,12327
+Scotland,S12000047,Fife,2003,11215
+Scotland,S12000010,East Lothian,2003,13634
+Scotland,S12000019,Midlothian,2003,11524
+Scotland,S12000036,City of Edinburgh,2003,15110
+Scotland,S12000014,Falkirk,2003,11305
+Scotland,S12000048,Perth and Kinross,2003,13040
+Scotland,S12000030,Stirling,2003,13175
+Scotland,S12000040,West Lothian,2003,11862
+Scotland,S12000039,West Dunbartonshire,2003,9886
+Scotland,S12000045,East Dunbartonshire,2003,15095
+Scotland,S12000049,Glasgow City,2003,11423
+Scotland,S12000011,East Renfrewshire,2003,16437
+Scotland,S12000038,Renfrewshire,2003,11688
+Scotland,S12000018,Inverclyde,2003,10634
+Scotland,S12000050,North Lanarkshire,2003,10934
+Scotland,S12000026,Scottish Borders,2003,12292
+Scotland,S12000006,Dumfries and Galloway,2003,11156
+Scotland,S12000008,East Ayrshire,2003,11226
+Scotland,S12000028,South Ayrshire,2003,12210
+Scotland,S12000029,South Lanarkshire,2003,11970
+Scotland,S12000033,Aberdeen City,2004,13661
+Scotland,S12000034,Aberdeenshire,2004,14372
+Scotland,S12000017,Highland,2004,11867
+Scotland,S12000020,Moray,2004,9624
+Scotland,S12000021,North Ayrshire,2004,10856
+Scotland,S12000035,Argyll and Bute,2004,10959
+Scotland,S12000013,Na h-Eileanan Siar,2004,10786
+Scotland,S12000023,Orkney Islands,2004,10704
+Scotland,S12000027,Shetland Islands,2004,11648
+Scotland,S12000041,Angus,2004,13674
+Scotland,S12000042,Dundee City,2004,10799
+Scotland,S12000005,Clackmannanshire,2004,13009
+Scotland,S12000047,Fife,2004,11796
+Scotland,S12000010,East Lothian,2004,14704
+Scotland,S12000019,Midlothian,2004,12498
+Scotland,S12000036,City of Edinburgh,2004,15765
+Scotland,S12000014,Falkirk,2004,11761
+Scotland,S12000048,Perth and Kinross,2004,14232
+Scotland,S12000030,Stirling,2004,14545
+Scotland,S12000040,West Lothian,2004,12152
+Scotland,S12000039,West Dunbartonshire,2004,10221
+Scotland,S12000045,East Dunbartonshire,2004,15591
+Scotland,S12000049,Glasgow City,2004,11805
+Scotland,S12000011,East Renfrewshire,2004,17113
+Scotland,S12000038,Renfrewshire,2004,11940
+Scotland,S12000018,Inverclyde,2004,10984
+Scotland,S12000050,North Lanarkshire,2004,11303
+Scotland,S12000026,Scottish Borders,2004,12939
+Scotland,S12000006,Dumfries and Galloway,2004,11651
+Scotland,S12000008,East Ayrshire,2004,11917
+Scotland,S12000028,South Ayrshire,2004,12913
+Scotland,S12000029,South Lanarkshire,2004,12557
+Scotland,S12000033,Aberdeen City,2005,14576
+Scotland,S12000034,Aberdeenshire,2005,15362
+Scotland,S12000017,Highland,2005,12201
+Scotland,S12000020,Moray,2005,9809
+Scotland,S12000021,North Ayrshire,2005,11228
+Scotland,S12000035,Argyll and Bute,2005,11609
+Scotland,S12000013,Na h-Eileanan Siar,2005,11367
+Scotland,S12000023,Orkney Islands,2005,10861
+Scotland,S12000027,Shetland Islands,2005,12092
+Scotland,S12000041,Angus,2005,13783
+Scotland,S12000042,Dundee City,2005,10843
+Scotland,S12000005,Clackmannanshire,2005,13297
+Scotland,S12000047,Fife,2005,12077
+Scotland,S12000010,East Lothian,2005,15290
+Scotland,S12000019,Midlothian,2005,13090
+Scotland,S12000036,City of Edinburgh,2005,16318
+Scotland,S12000014,Falkirk,2005,12135
+Scotland,S12000048,Perth and Kinross,2005,14583
+Scotland,S12000030,Stirling,2005,14837
+Scotland,S12000040,West Lothian,2005,12306
+Scotland,S12000039,West Dunbartonshire,2005,10528
+Scotland,S12000045,East Dunbartonshire,2005,16328
+Scotland,S12000049,Glasgow City,2005,12002
+Scotland,S12000011,East Renfrewshire,2005,17865
+Scotland,S12000038,Renfrewshire,2005,12362
+Scotland,S12000018,Inverclyde,2005,11421
+Scotland,S12000050,North Lanarkshire,2005,11715
+Scotland,S12000026,Scottish Borders,2005,13506
+Scotland,S12000006,Dumfries and Galloway,2005,11758
+Scotland,S12000008,East Ayrshire,2005,12326
+Scotland,S12000028,South Ayrshire,2005,13209
+Scotland,S12000029,South Lanarkshire,2005,13142
+Scotland,S12000033,Aberdeen City,2006,15411
+Scotland,S12000034,Aberdeenshire,2006,16096
+Scotland,S12000017,Highland,2006,13200
+Scotland,S12000020,Moray,2006,10945
+Scotland,S12000021,North Ayrshire,2006,11690
+Scotland,S12000035,Argyll and Bute,2006,12362
+Scotland,S12000013,Na h-Eileanan Siar,2006,11157
+Scotland,S12000023,Orkney Islands,2006,11996
+Scotland,S12000027,Shetland Islands,2006,13070
+Scotland,S12000041,Angus,2006,14175
+Scotland,S12000042,Dundee City,2006,11334
+Scotland,S12000005,Clackmannanshire,2006,13387
+Scotland,S12000047,Fife,2006,12171
+Scotland,S12000010,East Lothian,2006,15678
+Scotland,S12000019,Midlothian,2006,13724
+Scotland,S12000036,City of Edinburgh,2006,17217
+Scotland,S12000014,Falkirk,2006,12859
+Scotland,S12000048,Perth and Kinross,2006,15598
+Scotland,S12000030,Stirling,2006,15816
+Scotland,S12000040,West Lothian,2006,13042
+Scotland,S12000039,West Dunbartonshire,2006,11135
+Scotland,S12000045,East Dunbartonshire,2006,17143
+Scotland,S12000049,Glasgow City,2006,12623
+Scotland,S12000011,East Renfrewshire,2006,18625
+Scotland,S12000038,Renfrewshire,2006,12907
+Scotland,S12000018,Inverclyde,2006,11924
+Scotland,S12000050,North Lanarkshire,2006,11967
+Scotland,S12000026,Scottish Borders,2006,14139
+Scotland,S12000006,Dumfries and Galloway,2006,12499
+Scotland,S12000008,East Ayrshire,2006,12771
+Scotland,S12000028,South Ayrshire,2006,13966
+Scotland,S12000029,South Lanarkshire,2006,13451
+Scotland,S12000033,Aberdeen City,2007,16395
+Scotland,S12000034,Aberdeenshire,2007,17051
+Scotland,S12000017,Highland,2007,13698
+Scotland,S12000020,Moray,2007,11892
+Scotland,S12000021,North Ayrshire,2007,12342
+Scotland,S12000035,Argyll and Bute,2007,12940
+Scotland,S12000013,Na h-Eileanan Siar,2007,12257
+Scotland,S12000023,Orkney Islands,2007,13288
+Scotland,S12000027,Shetland Islands,2007,13525
+Scotland,S12000041,Angus,2007,15069
+Scotland,S12000042,Dundee City,2007,12011
+Scotland,S12000005,Clackmannanshire,2007,14107
+Scotland,S12000047,Fife,2007,13143
+Scotland,S12000010,East Lothian,2007,16295
+Scotland,S12000019,Midlothian,2007,14248
+Scotland,S12000036,City of Edinburgh,2007,17719
+Scotland,S12000014,Falkirk,2007,13542
+Scotland,S12000048,Perth and Kinross,2007,16054
+Scotland,S12000030,Stirling,2007,16495
+Scotland,S12000040,West Lothian,2007,14216
+Scotland,S12000039,West Dunbartonshire,2007,11374
+Scotland,S12000045,East Dunbartonshire,2007,17866
+Scotland,S12000049,Glasgow City,2007,13342
+Scotland,S12000011,East Renfrewshire,2007,19370
+Scotland,S12000038,Renfrewshire,2007,13401
+Scotland,S12000018,Inverclyde,2007,12441
+Scotland,S12000050,North Lanarkshire,2007,12733
+Scotland,S12000026,Scottish Borders,2007,14702
+Scotland,S12000006,Dumfries and Galloway,2007,13245
+Scotland,S12000008,East Ayrshire,2007,13534
+Scotland,S12000028,South Ayrshire,2007,14291
+Scotland,S12000029,South Lanarkshire,2007,14130
+Scotland,S12000033,Aberdeen City,2008,17159
+Scotland,S12000034,Aberdeenshire,2008,17943
+Scotland,S12000017,Highland,2008,15140
+Scotland,S12000020,Moray,2008,13989
+Scotland,S12000021,North Ayrshire,2008,12649
+Scotland,S12000035,Argyll and Bute,2008,13939
+Scotland,S12000013,Na h-Eileanan Siar,2008,12787
+Scotland,S12000023,Orkney Islands,2008,14171
+Scotland,S12000027,Shetland Islands,2008,14821
+Scotland,S12000041,Angus,2008,16018
+Scotland,S12000042,Dundee City,2008,12890
+Scotland,S12000005,Clackmannanshire,2008,14726
+Scotland,S12000047,Fife,2008,13767
+Scotland,S12000010,East Lothian,2008,16866
+Scotland,S12000019,Midlothian,2008,14892
+Scotland,S12000036,City of Edinburgh,2008,18079
+Scotland,S12000014,Falkirk,2008,14082
+Scotland,S12000048,Perth and Kinross,2008,16162
+Scotland,S12000030,Stirling,2008,16851
+Scotland,S12000040,West Lothian,2008,14197
+Scotland,S12000039,West Dunbartonshire,2008,11898
+Scotland,S12000045,East Dunbartonshire,2008,18823
+Scotland,S12000049,Glasgow City,2008,13583
+Scotland,S12000011,East Renfrewshire,2008,20272
+Scotland,S12000038,Renfrewshire,2008,14047
+Scotland,S12000018,Inverclyde,2008,13158
+Scotland,S12000050,North Lanarkshire,2008,13278
+Scotland,S12000026,Scottish Borders,2008,15318
+Scotland,S12000006,Dumfries and Galloway,2008,13985
+Scotland,S12000008,East Ayrshire,2008,13718
+Scotland,S12000028,South Ayrshire,2008,14973
+Scotland,S12000029,South Lanarkshire,2008,14618
+Scotland,S12000033,Aberdeen City,2009,17473
+Scotland,S12000034,Aberdeenshire,2009,18329
+Scotland,S12000017,Highland,2009,15465
+Scotland,S12000020,Moray,2009,14058
+Scotland,S12000021,North Ayrshire,2009,13035
+Scotland,S12000035,Argyll and Bute,2009,14581
+Scotland,S12000013,Na h-Eileanan Siar,2009,13225
+Scotland,S12000023,Orkney Islands,2009,15087
+Scotland,S12000027,Shetland Islands,2009,16307
+Scotland,S12000041,Angus,2009,15790
+Scotland,S12000042,Dundee City,2009,13017
+Scotland,S12000005,Clackmannanshire,2009,15307
+Scotland,S12000047,Fife,2009,13969
+Scotland,S12000010,East Lothian,2009,16887
+Scotland,S12000019,Midlothian,2009,15344
+Scotland,S12000036,City of Edinburgh,2009,18118
+Scotland,S12000014,Falkirk,2009,13956
+Scotland,S12000048,Perth and Kinross,2009,16210
+Scotland,S12000030,Stirling,2009,16914
+Scotland,S12000040,West Lothian,2009,13964
+Scotland,S12000039,West Dunbartonshire,2009,12388
+Scotland,S12000045,East Dunbartonshire,2009,18786
+Scotland,S12000049,Glasgow City,2009,13785
+Scotland,S12000011,East Renfrewshire,2009,20050
+Scotland,S12000038,Renfrewshire,2009,14453
+Scotland,S12000018,Inverclyde,2009,13465
+Scotland,S12000050,North Lanarkshire,2009,13387
+Scotland,S12000026,Scottish Borders,2009,15573
+Scotland,S12000006,Dumfries and Galloway,2009,14488
+Scotland,S12000008,East Ayrshire,2009,13814
+Scotland,S12000028,South Ayrshire,2009,15256
+Scotland,S12000029,South Lanarkshire,2009,14789
+Scotland,S12000033,Aberdeen City,2010,17712
+Scotland,S12000034,Aberdeenshire,2010,18753
+Scotland,S12000017,Highland,2010,15762
+Scotland,S12000020,Moray,2010,14291
+Scotland,S12000021,North Ayrshire,2010,13565
+Scotland,S12000035,Argyll and Bute,2010,15109
+Scotland,S12000013,Na h-Eileanan Siar,2010,13674
+Scotland,S12000023,Orkney Islands,2010,15779
+Scotland,S12000027,Shetland Islands,2010,16481
+Scotland,S12000041,Angus,2010,15800
+Scotland,S12000042,Dundee City,2010,12821
+Scotland,S12000005,Clackmannanshire,2010,15584
+Scotland,S12000047,Fife,2010,14174
+Scotland,S12000010,East Lothian,2010,17647
+Scotland,S12000019,Midlothian,2010,15925
+Scotland,S12000036,City of Edinburgh,2010,18214
+Scotland,S12000014,Falkirk,2010,13864
+Scotland,S12000048,Perth and Kinross,2010,16361
+Scotland,S12000030,Stirling,2010,16993
+Scotland,S12000040,West Lothian,2010,14268
+Scotland,S12000039,West Dunbartonshire,2010,12549
+Scotland,S12000045,East Dunbartonshire,2010,19143
+Scotland,S12000049,Glasgow City,2010,13714
+Scotland,S12000011,East Renfrewshire,2010,20185
+Scotland,S12000038,Renfrewshire,2010,14335
+Scotland,S12000018,Inverclyde,2010,13556
+Scotland,S12000050,North Lanarkshire,2010,13489
+Scotland,S12000026,Scottish Borders,2010,15961
+Scotland,S12000006,Dumfries and Galloway,2010,14728
+Scotland,S12000008,East Ayrshire,2010,14287
+Scotland,S12000028,South Ayrshire,2010,15711
+Scotland,S12000029,South Lanarkshire,2010,15150
+Scotland,S12000033,Aberdeen City,2011,18461
+Scotland,S12000034,Aberdeenshire,2011,19599
+Scotland,S12000017,Highland,2011,15689
+Scotland,S12000020,Moray,2011,14143
+Scotland,S12000021,North Ayrshire,2011,13644
+Scotland,S12000035,Argyll and Bute,2011,15044
+Scotland,S12000013,Na h-Eileanan Siar,2011,13773
+Scotland,S12000023,Orkney Islands,2011,16444
+Scotland,S12000027,Shetland Islands,2011,16406
+Scotland,S12000041,Angus,2011,16067
+Scotland,S12000042,Dundee City,2011,13101
+Scotland,S12000005,Clackmannanshire,2011,15828
+Scotland,S12000047,Fife,2011,14345
+Scotland,S12000010,East Lothian,2011,17981
+Scotland,S12000019,Midlothian,2011,16237
+Scotland,S12000036,City of Edinburgh,2011,18750
+Scotland,S12000014,Falkirk,2011,14361
+Scotland,S12000048,Perth and Kinross,2011,17173
+Scotland,S12000030,Stirling,2011,17736
+Scotland,S12000040,West Lothian,2011,14495
+Scotland,S12000039,West Dunbartonshire,2011,12829
+Scotland,S12000045,East Dunbartonshire,2011,19460
+Scotland,S12000049,Glasgow City,2011,13795
+Scotland,S12000011,East Renfrewshire,2011,20019
+Scotland,S12000038,Renfrewshire,2011,14493
+Scotland,S12000018,Inverclyde,2011,13795
+Scotland,S12000050,North Lanarkshire,2011,13707
+Scotland,S12000026,Scottish Borders,2011,16168
+Scotland,S12000006,Dumfries and Galloway,2011,14861
+Scotland,S12000008,East Ayrshire,2011,14391
+Scotland,S12000028,South Ayrshire,2011,16074
+Scotland,S12000029,South Lanarkshire,2011,15433
+Scotland,S12000033,Aberdeen City,2012,19265
+Scotland,S12000034,Aberdeenshire,2012,20246
+Scotland,S12000017,Highland,2012,16345
+Scotland,S12000020,Moray,2012,14877
+Scotland,S12000021,North Ayrshire,2012,14018
+Scotland,S12000035,Argyll and Bute,2012,15749
+Scotland,S12000013,Na h-Eileanan Siar,2012,13983
+Scotland,S12000023,Orkney Islands,2012,16844
+Scotland,S12000027,Shetland Islands,2012,16983
+Scotland,S12000041,Angus,2012,16512
+Scotland,S12000042,Dundee City,2012,13486
+Scotland,S12000005,Clackmannanshire,2012,16430
+Scotland,S12000047,Fife,2012,14743
+Scotland,S12000010,East Lothian,2012,18208
+Scotland,S12000019,Midlothian,2012,16567
+Scotland,S12000036,City of Edinburgh,2012,19569
+Scotland,S12000014,Falkirk,2012,14964
+Scotland,S12000048,Perth and Kinross,2012,17557
+Scotland,S12000030,Stirling,2012,18261
+Scotland,S12000040,West Lothian,2012,14909
+Scotland,S12000039,West Dunbartonshire,2012,13341
+Scotland,S12000045,East Dunbartonshire,2012,19647
+Scotland,S12000049,Glasgow City,2012,14221
+Scotland,S12000011,East Renfrewshire,2012,20366
+Scotland,S12000038,Renfrewshire,2012,14867
+Scotland,S12000018,Inverclyde,2012,14242
+Scotland,S12000050,North Lanarkshire,2012,14070
+Scotland,S12000026,Scottish Borders,2012,16190
+Scotland,S12000006,Dumfries and Galloway,2012,15340
+Scotland,S12000008,East Ayrshire,2012,14622
+Scotland,S12000028,South Ayrshire,2012,16574
+Scotland,S12000029,South Lanarkshire,2012,15799
+Scotland,S12000033,Aberdeen City,2013,20490
+Scotland,S12000034,Aberdeenshire,2013,21492
+Scotland,S12000017,Highland,2013,17014
+Scotland,S12000020,Moray,2013,15403
+Scotland,S12000021,North Ayrshire,2013,14650
+Scotland,S12000035,Argyll and Bute,2013,15723
+Scotland,S12000013,Na h-Eileanan Siar,2013,14353
+Scotland,S12000023,Orkney Islands,2013,17237
+Scotland,S12000027,Shetland Islands,2013,17722
+Scotland,S12000041,Angus,2013,17341
+Scotland,S12000042,Dundee City,2013,14111
+Scotland,S12000005,Clackmannanshire,2013,17092
+Scotland,S12000047,Fife,2013,15388
+Scotland,S12000010,East Lothian,2013,19075
+Scotland,S12000019,Midlothian,2013,17479
+Scotland,S12000036,City of Edinburgh,2013,20007
+Scotland,S12000014,Falkirk,2013,15403
+Scotland,S12000048,Perth and Kinross,2013,18145
+Scotland,S12000030,Stirling,2013,18766
+Scotland,S12000040,West Lothian,2013,15513
+Scotland,S12000039,West Dunbartonshire,2013,13505
+Scotland,S12000045,East Dunbartonshire,2013,20201
+Scotland,S12000049,Glasgow City,2013,14466
+Scotland,S12000011,East Renfrewshire,2013,21345
+Scotland,S12000038,Renfrewshire,2013,15425
+Scotland,S12000018,Inverclyde,2013,14732
+Scotland,S12000050,North Lanarkshire,2013,14525
+Scotland,S12000026,Scottish Borders,2013,16808
+Scotland,S12000006,Dumfries and Galloway,2013,15809
+Scotland,S12000008,East Ayrshire,2013,15263
+Scotland,S12000028,South Ayrshire,2013,17179
+Scotland,S12000029,South Lanarkshire,2013,16104
+Scotland,S12000033,Aberdeen City,2014,21184
+Scotland,S12000034,Aberdeenshire,2014,21937
+Scotland,S12000017,Highland,2014,17237
+Scotland,S12000020,Moray,2014,15794
+Scotland,S12000021,North Ayrshire,2014,14980
+Scotland,S12000035,Argyll and Bute,2014,15877
+Scotland,S12000013,Na h-Eileanan Siar,2014,14784
+Scotland,S12000023,Orkney Islands,2014,17569
+Scotland,S12000027,Shetland Islands,2014,18437
+Scotland,S12000041,Angus,2014,17833
+Scotland,S12000042,Dundee City,2014,14453
+Scotland,S12000005,Clackmannanshire,2014,17520
+Scotland,S12000047,Fife,2014,15738
+Scotland,S12000010,East Lothian,2014,19743
+Scotland,S12000019,Midlothian,2014,17884
+Scotland,S12000036,City of Edinburgh,2014,20441
+Scotland,S12000014,Falkirk,2014,15529
+Scotland,S12000048,Perth and Kinross,2014,18353
+Scotland,S12000030,Stirling,2014,19036
+Scotland,S12000040,West Lothian,2014,16094
+Scotland,S12000039,West Dunbartonshire,2014,13763
+Scotland,S12000045,East Dunbartonshire,2014,20434
+Scotland,S12000049,Glasgow City,2014,14991
+Scotland,S12000011,East Renfrewshire,2014,21645
+Scotland,S12000038,Renfrewshire,2014,15757
+Scotland,S12000018,Inverclyde,2014,15084
+Scotland,S12000050,North Lanarkshire,2014,15204
+Scotland,S12000026,Scottish Borders,2014,17597
+Scotland,S12000006,Dumfries and Galloway,2014,16159
+Scotland,S12000008,East Ayrshire,2014,15593
+Scotland,S12000028,South Ayrshire,2014,17469
+Scotland,S12000029,South Lanarkshire,2014,16273
+Scotland,S12000033,Aberdeen City,2015,21163
+Scotland,S12000034,Aberdeenshire,2015,21973
+Scotland,S12000017,Highland,2015,17895
+Scotland,S12000020,Moray,2015,16412
+Scotland,S12000021,North Ayrshire,2015,15433
+Scotland,S12000035,Argyll and Bute,2015,16509
+Scotland,S12000013,Na h-Eileanan Siar,2015,16079
+Scotland,S12000023,Orkney Islands,2015,17635
+Scotland,S12000027,Shetland Islands,2015,19176
+Scotland,S12000041,Angus,2015,18271
+Scotland,S12000042,Dundee City,2015,14711
+Scotland,S12000005,Clackmannanshire,2015,17948
+Scotland,S12000047,Fife,2015,16363
+Scotland,S12000010,East Lothian,2015,20329
+Scotland,S12000019,Midlothian,2015,18186
+Scotland,S12000036,City of Edinburgh,2015,21257
+Scotland,S12000014,Falkirk,2015,15938
+Scotland,S12000048,Perth and Kinross,2015,18972
+Scotland,S12000030,Stirling,2015,19573
+Scotland,S12000040,West Lothian,2015,16548
+Scotland,S12000039,West Dunbartonshire,2015,14220
+Scotland,S12000045,East Dunbartonshire,2015,21359
+Scotland,S12000049,Glasgow City,2015,15426
+Scotland,S12000011,East Renfrewshire,2015,22965
+Scotland,S12000038,Renfrewshire,2015,16426
+Scotland,S12000018,Inverclyde,2015,15846
+Scotland,S12000050,North Lanarkshire,2015,15555
+Scotland,S12000026,Scottish Borders,2015,17988
+Scotland,S12000006,Dumfries and Galloway,2015,16881
+Scotland,S12000008,East Ayrshire,2015,16016
+Scotland,S12000028,South Ayrshire,2015,17773
+Scotland,S12000029,South Lanarkshire,2015,16953
+Scotland,S12000033,Aberdeen City,2016,20257
+Scotland,S12000034,Aberdeenshire,2016,20727
+Scotland,S12000017,Highland,2016,18093
+Scotland,S12000020,Moray,2016,16564
+Scotland,S12000021,North Ayrshire,2016,15542
+Scotland,S12000035,Argyll and Bute,2016,16909
+Scotland,S12000013,Na h-Eileanan Siar,2016,16310
+Scotland,S12000023,Orkney Islands,2016,17778
+Scotland,S12000027,Shetland Islands,2016,19568
+Scotland,S12000041,Angus,2016,18470
+Scotland,S12000042,Dundee City,2016,14855
+Scotland,S12000005,Clackmannanshire,2016,18210
+Scotland,S12000047,Fife,2016,16645
+Scotland,S12000010,East Lothian,2016,20211
+Scotland,S12000019,Midlothian,2016,18246
+Scotland,S12000036,City of Edinburgh,2016,21575
+Scotland,S12000014,Falkirk,2016,16522
+Scotland,S12000048,Perth and Kinross,2016,19144
+Scotland,S12000030,Stirling,2016,19741
+Scotland,S12000040,West Lothian,2016,17034
+Scotland,S12000039,West Dunbartonshire,2016,14513
+Scotland,S12000045,East Dunbartonshire,2016,21686
+Scotland,S12000049,Glasgow City,2016,15841
+Scotland,S12000011,East Renfrewshire,2016,22676
+Scotland,S12000038,Renfrewshire,2016,16561
+Scotland,S12000018,Inverclyde,2016,16010
+Scotland,S12000050,North Lanarkshire,2016,16017
+Scotland,S12000026,Scottish Borders,2016,18232
+Scotland,S12000006,Dumfries and Galloway,2016,17201
+Scotland,S12000008,East Ayrshire,2016,16102
+Scotland,S12000028,South Ayrshire,2016,17891
+Scotland,S12000029,South Lanarkshire,2016,17109
+Scotland,S12000033,Aberdeen City,2017,20397
+Scotland,S12000034,Aberdeenshire,2017,20830
+Scotland,S12000017,Highland,2017,18435
+Scotland,S12000020,Moray,2017,17056
+Scotland,S12000021,North Ayrshire,2017,15812
+Scotland,S12000035,Argyll and Bute,2017,17256
+Scotland,S12000013,Na h-Eileanan Siar,2017,16799
+Scotland,S12000023,Orkney Islands,2017,17976
+Scotland,S12000027,Shetland Islands,2017,19534
+Scotland,S12000041,Angus,2017,18682
+Scotland,S12000042,Dundee City,2017,14999
+Scotland,S12000005,Clackmannanshire,2017,18509
+Scotland,S12000047,Fife,2017,17067
+Scotland,S12000010,East Lothian,2017,20532
+Scotland,S12000019,Midlothian,2017,18203
+Scotland,S12000036,City of Edinburgh,2017,22175
+Scotland,S12000014,Falkirk,2017,17139
+Scotland,S12000048,Perth and Kinross,2017,19526
+Scotland,S12000030,Stirling,2017,20033
+Scotland,S12000040,West Lothian,2017,17554
+Scotland,S12000039,West Dunbartonshire,2017,15227
+Scotland,S12000045,East Dunbartonshire,2017,22461
+Scotland,S12000049,Glasgow City,2017,16073
+Scotland,S12000011,East Renfrewshire,2017,22805
+Scotland,S12000038,Renfrewshire,2017,16837
+Scotland,S12000018,Inverclyde,2017,16305
+Scotland,S12000050,North Lanarkshire,2017,16238
+Scotland,S12000026,Scottish Borders,2017,18532
+Scotland,S12000006,Dumfries and Galloway,2017,17428
+Scotland,S12000008,East Ayrshire,2017,16412
+Scotland,S12000028,South Ayrshire,2017,18023
+Scotland,S12000029,South Lanarkshire,2017,17612
+Scotland,S12000033,Aberdeen City,2018,20544
+Scotland,S12000034,Aberdeenshire,2018,21714
+Scotland,S12000017,Highland,2018,18956
+Scotland,S12000020,Moray,2018,17765
+Scotland,S12000021,North Ayrshire,2018,16497
+Scotland,S12000035,Argyll and Bute,2018,18174
+Scotland,S12000013,Na h-Eileanan Siar,2018,17796
+Scotland,S12000023,Orkney Islands,2018,18425
+Scotland,S12000027,Shetland Islands,2018,19741
+Scotland,S12000041,Angus,2018,19081
+Scotland,S12000042,Dundee City,2018,15392
+Scotland,S12000005,Clackmannanshire,2018,18676
+Scotland,S12000047,Fife,2018,17327
+Scotland,S12000010,East Lothian,2018,21017
+Scotland,S12000019,Midlothian,2018,18871
+Scotland,S12000036,City of Edinburgh,2018,23060
+Scotland,S12000014,Falkirk,2018,17862
+Scotland,S12000048,Perth and Kinross,2018,20264
+Scotland,S12000030,Stirling,2018,20319
+Scotland,S12000040,West Lothian,2018,18076
+Scotland,S12000039,West Dunbartonshire,2018,15920
+Scotland,S12000045,East Dunbartonshire,2018,23183
+Scotland,S12000049,Glasgow City,2018,16284
+Scotland,S12000011,East Renfrewshire,2018,23250
+Scotland,S12000038,Renfrewshire,2018,17298
+Scotland,S12000018,Inverclyde,2018,16800
+Scotland,S12000050,North Lanarkshire,2018,16561
+Scotland,S12000026,Scottish Borders,2018,18759
+Scotland,S12000006,Dumfries and Galloway,2018,17816
+Scotland,S12000008,East Ayrshire,2018,16478
+Scotland,S12000028,South Ayrshire,2018,18438
+Scotland,S12000029,South Lanarkshire,2018,18195
+Scotland,S12000033,Aberdeen City,2019,21274
+Scotland,S12000034,Aberdeenshire,2019,22258
+Scotland,S12000017,Highland,2019,19805
+Scotland,S12000020,Moray,2019,18681
+Scotland,S12000021,North Ayrshire,2019,16932
+Scotland,S12000035,Argyll and Bute,2019,19263
+Scotland,S12000013,Na h-Eileanan Siar,2019,18782
+Scotland,S12000023,Orkney Islands,2019,19065
+Scotland,S12000027,Shetland Islands,2019,20622
+Scotland,S12000041,Angus,2019,19437
+Scotland,S12000042,Dundee City,2019,16404
+Scotland,S12000005,Clackmannanshire,2019,19749
+Scotland,S12000047,Fife,2019,17841
+Scotland,S12000010,East Lothian,2019,22457
+Scotland,S12000019,Midlothian,2019,18894
+Scotland,S12000036,City of Edinburgh,2019,24418
+Scotland,S12000014,Falkirk,2019,18319
+Scotland,S12000048,Perth and Kinross,2019,21149
+Scotland,S12000030,Stirling,2019,20851
+Scotland,S12000040,West Lothian,2019,18513
+Scotland,S12000039,West Dunbartonshire,2019,16493
+Scotland,S12000045,East Dunbartonshire,2019,23187
+Scotland,S12000049,Glasgow City,2019,17043
+Scotland,S12000011,East Renfrewshire,2019,22589
+Scotland,S12000038,Renfrewshire,2019,18130
+Scotland,S12000018,Inverclyde,2019,17620
+Scotland,S12000050,North Lanarkshire,2019,16966
+Scotland,S12000026,Scottish Borders,2019,19711
+Scotland,S12000006,Dumfries and Galloway,2019,18584
+Scotland,S12000008,East Ayrshire,2019,17198
+Scotland,S12000028,South Ayrshire,2019,18775
+Scotland,S12000029,South Lanarkshire,2019,18797
+Scotland,S12000033,Aberdeen City,2020,20697
+Scotland,S12000034,Aberdeenshire,2020,21906
+Scotland,S12000017,Highland,2020,19656
+Scotland,S12000020,Moray,2020,18562
+Scotland,S12000021,North Ayrshire,2020,17080
+Scotland,S12000035,Argyll and Bute,2020,19286
+Scotland,S12000013,Na h-Eileanan Siar,2020,18721
+Scotland,S12000023,Orkney Islands,2020,19168
+Scotland,S12000027,Shetland Islands,2020,20659
+Scotland,S12000041,Angus,2020,19211
+Scotland,S12000042,Dundee City,2020,16547
+Scotland,S12000005,Clackmannanshire,2020,19318
+Scotland,S12000047,Fife,2020,17963
+Scotland,S12000010,East Lothian,2020,22303
+Scotland,S12000019,Midlothian,2020,19252
+Scotland,S12000036,City of Edinburgh,2020,24006
+Scotland,S12000014,Falkirk,2020,18276
+Scotland,S12000048,Perth and Kinross,2020,21127
+Scotland,S12000030,Stirling,2020,20416
+Scotland,S12000040,West Lothian,2020,18624
+Scotland,S12000039,West Dunbartonshire,2020,16457
+Scotland,S12000045,East Dunbartonshire,2020,22567
+Scotland,S12000049,Glasgow City,2020,17287
+Scotland,S12000011,East Renfrewshire,2020,22402
+Scotland,S12000038,Renfrewshire,2020,18075
+Scotland,S12000018,Inverclyde,2020,17347
+Scotland,S12000050,North Lanarkshire,2020,17070
+Scotland,S12000026,Scottish Borders,2020,19817
+Scotland,S12000006,Dumfries and Galloway,2020,18817
+Scotland,S12000008,East Ayrshire,2020,17227
+Scotland,S12000028,South Ayrshire,2020,18762
+Scotland,S12000029,South Lanarkshire,2020,18926
+Scotland,S12000033,Aberdeen City,2021,20871
+Scotland,S12000034,Aberdeenshire,2021,22259
+Scotland,S12000017,Highland,2021,20194
+Scotland,S12000020,Moray,2021,18856
+Scotland,S12000021,North Ayrshire,2021,17386
+Scotland,S12000035,Argyll and Bute,2021,19536
+Scotland,S12000013,Na h-Eileanan Siar,2021,19003
+Scotland,S12000023,Orkney Islands,2021,19893
+Scotland,S12000027,Shetland Islands,2021,20907
+Scotland,S12000041,Angus,2021,19346
+Scotland,S12000042,Dundee City,2021,17066
+Scotland,S12000005,Clackmannanshire,2021,19171
+Scotland,S12000047,Fife,2021,18338
+Scotland,S12000010,East Lothian,2021,22842
+Scotland,S12000019,Midlothian,2021,20060
+Scotland,S12000036,City of Edinburgh,2021,25272
+Scotland,S12000014,Falkirk,2021,18611
+Scotland,S12000048,Perth and Kinross,2021,21639
+Scotland,S12000030,Stirling,2021,21455
+Scotland,S12000040,West Lothian,2021,19010
+Scotland,S12000039,West Dunbartonshire,2021,16926
+Scotland,S12000045,East Dunbartonshire,2021,23726
+Scotland,S12000049,Glasgow City,2021,17872
+Scotland,S12000011,East Renfrewshire,2021,23306
+Scotland,S12000038,Renfrewshire,2021,18062
+Scotland,S12000018,Inverclyde,2021,18321
+Scotland,S12000050,North Lanarkshire,2021,17261
+Scotland,S12000026,Scottish Borders,2021,20174
+Scotland,S12000006,Dumfries and Galloway,2021,19418
+Scotland,S12000008,East Ayrshire,2021,17712
+Scotland,S12000028,South Ayrshire,2021,19760
+Scotland,S12000029,South Lanarkshire,2021,19404
+Scotland,S12000033,Aberdeen City,2022,21004
+Scotland,S12000034,Aberdeenshire,2022,23174
+Scotland,S12000017,Highland,2022,21303
+Scotland,S12000020,Moray,2022,19844
+Scotland,S12000021,North Ayrshire,2022,18353
+Scotland,S12000035,Argyll and Bute,2022,20701
+Scotland,S12000013,Na h-Eileanan Siar,2022,20233
+Scotland,S12000023,Orkney Islands,2022,21132
+Scotland,S12000027,Shetland Islands,2022,22025
+Scotland,S12000041,Angus,2022,20352
+Scotland,S12000042,Dundee City,2022,17653
+Scotland,S12000005,Clackmannanshire,2022,19846
+Scotland,S12000047,Fife,2022,19314
+Scotland,S12000010,East Lothian,2022,23988
+Scotland,S12000019,Midlothian,2022,20997
+Scotland,S12000036,City of Edinburgh,2022,26565
+Scotland,S12000014,Falkirk,2022,19559
+Scotland,S12000048,Perth and Kinross,2022,22833
+Scotland,S12000030,Stirling,2022,22756
+Scotland,S12000040,West Lothian,2022,20355
+Scotland,S12000039,West Dunbartonshire,2022,17602
+Scotland,S12000045,East Dunbartonshire,2022,25270
+Scotland,S12000049,Glasgow City,2022,18571
+Scotland,S12000011,East Renfrewshire,2022,24829
+Scotland,S12000038,Renfrewshire,2022,18905
+Scotland,S12000018,Inverclyde,2022,18982
+Scotland,S12000050,North Lanarkshire,2022,18143
+Scotland,S12000026,Scottish Borders,2022,21187
+Scotland,S12000006,Dumfries and Galloway,2022,20326
+Scotland,S12000008,East Ayrshire,2022,18961
+Scotland,S12000028,South Ayrshire,2022,20983
+Scotland,S12000029,South Lanarkshire,2022,20445
