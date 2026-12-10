@@ -1,0 +1,31 @@
+010-2 PRESENTATION SPEAKER SCRIPT (approximately 10–12 minutes)
+
+Slide 1 – Introduction
+This presentation explains the design of an OLAP-style NoSQL data warehouse using MongoDB. The project examines Scottish life expectancy in relation to gross disposable household income per head, referred to as GDHI. The presentation focuses on the compulsory requirements: preparing and integrating the data, explaining the warehouse structure, and demonstrating five analytical queries.
+
+Slide 2 – Aim and capabilities
+The aim was to build a warehouse that can answer five questions. These are life expectancy at birth for a selected area; life expectancy for the source age category 60 to 64 for a selected area; life expectancy at birth for a selected income band; life expectancy for the 60 to 64 category for a selected income band; and GDHI per head for a selected area. The work is deliberately limited to these required capabilities.
+
+Slide 3 – Data sources
+Two datasets were used. The first contains Scottish local-authority life expectancy observations, separated by sex, age category and reporting period. The second contains annual GDHI per head for Scottish local authorities. Both sources cover 32 local-authority areas. The GDHI data ends in 2022, whereas the life expectancy source includes later periods. This difference in coverage had to be handled during integration.
+
+Slide 4 – Data cleaning and manipulation
+The life expectancy data was filtered to retain the two relevant source categories: less than one year, representing life expectancy at birth, and 60 to 64. Relevant fields were retained, including the local-authority code, area name, period, year, sex, age group and life expectancy. The GDHI data was reshaped into a long format so that each area and year formed an individual record. The two datasets were matched using local-authority code and the year ending the life-expectancy period. This avoids relying only on text names. Four income bands were derived from GDHI per head for analysis. They are project-created groups rather than official ONS categories.
+
+Slide 5 – Cleaning results
+The selected life expectancy file contains 2,816 records and the long GDHI file contains 832 records. After matching, the integrated dataset contains 2,560 records across 32 local authorities. A further 256 life expectancy records for 2023 and 2024 were not integrated because there were no corresponding GDHI values in the supplied source period. These observations were not given invented income values. Quality checks on the prepared CSV files found no duplicate rows and no missing cells. These checks relate to the prepared files, not a claim that the original source publications are free from errors.
+
+Slide 6 – Warehouse structure
+The MongoDB database is named Scottish_GDHI_Life_Expectancy. It contains three collections. The life_expectancy collection stores the selected life expectancy observations. The gdhi collection stores annual GDHI values in long format. The integrated_data collection contains the matched life expectancy and GDHI records together with the derived income band. The integrated collection is denormalised for analysis, which means that the relevant income value is already present alongside each life expectancy observation. This makes the required aggregation queries simpler to run.
+
+Slide 7 – Five aggregation queries
+Five aggregation pipelines were designed. The first filters a chosen area and the birth category, then displays results by year and sex. The second does the same for the 60 to 64 category. The third filters a chosen income band and birth category, then calculates an average and record count. The fourth repeats this for the 60 to 64 category. The fifth selects a local authority and displays GDHI per head by year. The supplied code package contains the pipelines as separate JavaScript files.
+
+Slide 8 – Results by area and income band
+For Q1, Clackmannanshire's 2001 to 2003 reporting period recorded life expectancy at birth of 73.5 years for males and 78.6 years for females. For Q2, the corresponding figures for the 60 to 64 source category were 18.7 additional years for males and 21.7 for females. Q3 filtered the Low income band at birth and produced an average of 76.10 years from 96 observations. Q4 filtered the Low income band for the 60 to 64 category and produced an average of 20.44 additional years from 96 observations. These averages describe the records in the prepared integrated dataset and should not be interpreted as causal effects of income.
+
+Slide 9 – GDHI result
+For Q5, Clackmannanshire's GDHI per head in the matched integrated dataset increased from £12,327 in 2003 to £19,846 in 2022. This is an increase of £7,519, or approximately 61.0 percent. The graph shows the general upward movement across the matched years. GDHI per head is an area-level measure and does not mean every household or individual has that income.
+
+Slide 10 – Conclusion and limitations
+The project demonstrates a MongoDB warehouse with three collections and an integrated dataset that supports all five required analytical questions. Local-authority code and year were used to match the sources, and aggregation pipelines were used to filter, project, sort and group the data. The main limitations are the source age category of 60 to 64, the fact that income bands were derived for this project, and the absence of matching GDHI values after 2022. The final practical checks are to run the queries in MongoDB Compass, capture genuine output screenshots, and publish the code with a README and at least two meaningful GitHub commits.
